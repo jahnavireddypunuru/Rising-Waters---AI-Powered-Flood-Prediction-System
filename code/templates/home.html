@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rising Waters</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌊 Rising Waters</h1>
+
+    <h2>Flood Prediction System</h2>
+
+    <p>
+        This application predicts the possibility of floods using
+        Machine Learning.
+    </p>
+
+    <p>
+        Enter weather parameters and receive an instant prediction.
+    </p>
+
+    <a href="/Predict">
+        <button class="btn">
+            Predict Flood
+        </button>
+    </a>
+
+</div>
+
+<script src="{{ url_for('static', filename='main.js') }}"></script>
+
+</body>
+</html>
